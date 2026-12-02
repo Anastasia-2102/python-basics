@@ -1,0 +1,2 @@
+- `--no-package`: creates a project without setting it up as a Python package.
+- `--vcs none`: creates a project without initializing a Git repository.
