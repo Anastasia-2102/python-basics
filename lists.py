@@ -26,6 +26,7 @@ console.print("orange", style="rgb(255,165,0)")
 console.print("teal", style="rgb(0,128,128)")
 
 teal = [0, 128, 128]
+purple = [128, 0, 128]
 
 def show(name, color):
     """Print a color's name and channels, in that color."""
@@ -68,3 +69,14 @@ show("invert teal", invert(teal))
 
 from_ai = [255 - c for c in orange]
 print(invert(orange) == from_ai)
+
+def quarter(color):
+    """Return each color channel at one-quarter strength."""
+    quartered = []
+    for channel in color:
+        quartered.append((channel  + 128) // 2)
+    return quartered
+
+show("quarter orange", quarter(orange))
+show("quarter teal", quarter(teal))
+show("quarter purple", quarter(purple))
