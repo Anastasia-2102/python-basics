@@ -49,9 +49,17 @@ def describe_point(x, y):
         return "origin"
     if x == 0 or y == 0:
         return "on an axis"
-    return "in a quadrant"
+    if x > 0 and y > 0:
+        return "Q1"
+    if x < 0 and y > 0:
+        return "Q2"
+    if x < 0 and y < 0:
+        return "Q3"
+    return "Q4"
 
 print(describe_point(0, 0))
-print(describe_point(0, 5))
-print(describe_point(3, 0))
-print(describe_point(3, 4))
+print(describe_point(0, 3))
+print(describe_point(2, 3))
+print(describe_point(-2, 3))
+print(describe_point(-2, -3))
+print(describe_point(2, -3))
