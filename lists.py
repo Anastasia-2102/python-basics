@@ -70,13 +70,13 @@ show("invert teal", invert(teal))
 from_ai = [255 - c for c in orange]
 print(invert(orange) == from_ai)
 
-def quarter(color):
+def mute(color):
     """Return each color channel at one-quarter strength."""
-    quartered = []
+    muted = []
     for channel in color:
-        quartered.append((channel  + 128) // 2)
-    return quartered
+        muted.append((channel  + 128) // 2)
+    return muted
 
-show("quarter orange", quarter(orange))
-show("quarter teal", quarter(teal))
-show("quarter purple", quarter(purple))
+show("mute orange", mute(orange))
+show("mute teal", mute(teal))
+show("mute purple", mute(purple))
