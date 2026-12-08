@@ -55,3 +55,6 @@ def high_green_short(color_dict):
 print(high_green_short(colors) == high_green(colors))
 
 plot_colors(colors, "colors3d.png")
+print(f"{len(high_red(colors))} colors have a lot of red.")
+print(f"{len(high_green(colors))} colors have a lot of green.")
+print(f"{len(dark_colors(colors))} colors are dark.")
