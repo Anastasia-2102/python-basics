@@ -71,5 +71,8 @@ print(distance_2d((0, 0), (3, 4)))
 print(distance_3d((0, 0, 0) , (2, 3, 6)))
 print(distance_3d(colors["red"], colors["orange"]))
 print(distance_3d(colors["red"], colors["blue"]))
+
 print(distances_from(red, colors))
+print(distances_from(colors["blue"], colors))
+print(within(colors["blue"], colors, 250))
 
