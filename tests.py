@@ -16,6 +16,15 @@ def invert(color):
     return inverted
 
 
+def darken(color, amount):
+    """Return the color with amount taken from every channel."""
+    result = []
+
+    for channel in color:
+        result.append(channel - amount)
+    return result
+
+
 def dim(color):
     result = []
 
@@ -56,5 +65,7 @@ colors2 = {
 }
 
 assert first_high_blue(colors2) == "teal"
+assert darken([200, 100, 50], 50) == [150, 50, 0]
+assert darken([255, 255, 255], 55) == [200, 200, 200]
 
 print("All tests passed.")
